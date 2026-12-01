@@ -1,17 +1,18 @@
 # Member Registration Application
 
-A member registration application that collects a user's first name, last name, password, age, and gender, saves the entry, and adds it to a member list.
+A mobile member registration application built with Flutter and Dart. It collects a user's first name, last name, password, age, and gender, saves the entry, and adds it to a member list.
 
 ## Features
 
-* **Member Input Form:** Collects first name, last name, password, age, and gender.
-* **Save & Add to List:** Records submitted member information and appends the new member to the displayed list.
-* **Member Overview:** Displays registered members in a clear list format.
+* **Member Registration Form:** Collects first name, last name, password, age, and gender inputs.
+* **Save & List Update:** Validates/saves the submitted details and appends the new member directly to the list view.
+* **Dynamic Member List:** Displays registered members cleanly on screen.
 
 ## Built With
 
-* **Language / Framework:** `[e.g., C# / Windows Forms, Python / Tkinter, HTML / CSS / JavaScript]`
-* **Storage:** `[e.g., In-memory list, SQL Server, JSON/text file]`
+* **Framework:** Flutter
+* **Language:** Dart
+* **IDE:** Android Studio
 
 ## Getting Started
 
