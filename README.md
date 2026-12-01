@@ -1,16 +1,20 @@
-# Üye Kayıt Uygulaması (`uye_kayit_uygulamasi`)
+# Member Registration Application
 
-Flutter ile geliştirilmiş basit ve sade bir üye kayıt ve listeleme uygulaması.
+A member registration application that collects a user's first name, last name, password, age, and gender, saves the entry, and adds it to a member list.
 
-## Özellikler
+## Features
 
-- **Üye Ekleme Formu:** Ad, soyad, şifre (gizle/göster), yaş ve cinsiyet seçimi (`Erkek` / `Kız`) ile form doğrulama.
-- **Tekrar Kayıt Kontrolü:** Aynı ad ve soyada sahip bir kullanıcı listede zaten varsa uyarı gösterir.
-- **Üye Listesi:** Kayıtlı üyeleri ayrı bir ekranda cinsiyet rengine göre avatarlarla listeler ve listeden üye silmeye olanak tanır.
+* **Member Input Form:** Collects first name, last name, password, age, and gender.
+* **Save & Add to List:** Records submitted member information and appends the new member to the displayed list.
+* **Member Overview:** Displays registered members in a clear list format.
 
-## Çalıştırma
+## Built With
 
-```bash
-flutter pub get
-flutter run
-```
+* **Language / Framework:** `[e.g., C# / Windows Forms, Python / Tkinter, HTML / CSS / JavaScript]`
+* **Storage:** `[e.g., In-memory list, SQL Server, JSON/text file]`
+
+## Getting Started
+
+1. Clone the repository:
+   ```bash
+   git clone [https://github.com/FurkanIsmailDMRC/Member-Registration-Application.git](https://github.com/FurkanIsmailDMRC/Member-Registration-Application.git)
